@@ -1,70 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Alex Carter | JavaScript Developer</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Interactive Navigation Menu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- Navbar -->
-    <nav id="navbar">
-        <div class="logo">JS Dev</div>
+<nav id="navbar">
+    <h2 class="logo">My<span>Site</span></h2>
 
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+    <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
-        <div class="hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </nav>
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Modern Interactive Website</h1>
+        <p>
+            A colorful navigation website with smooth scrolling,
+            hover effects and responsive modern layout.
+        </p>
+    </div>
+</section>
 
-    <!-- Hero Section -->
-    <section id="home" class="section hero">
-        <div class="content">
-            <h1>Hi, I'm <span>Alex Carter</span></h1>
-            <p>Creative JavaScript Developer building modern web experiences.</p>
-            <button>Hire Me</button>
-        </div>
-    </section>
+<section id="about" class="section light">
+<h2>About Us</h2>
+<p>This project demonstrates an interactive navigation menu.</p>
+</section>
 
-    <!-- About -->
-    <section id="about" class="section">
-        <h2>About Me</h2>
-        <p>I specialize in building responsive and dynamic web applications using modern JavaScript technologies.</p>
-    </section>
+<section id="services" class="section">
+<h2>Our Services</h2>
 
-    <!-- Skills -->
-    <section id="skills" class="section">
-        <h2>Skills</h2>
-        <div class="cards">
-            <div class="card">JavaScript</div>
-            <div class="card">React</div>
-            <div class="card">Node.js</div>
-            <div class="card">UI/UX Design</div>
-        </div>
-    </section>
+<div class="cards">
+<div class="card"><i class="fa fa-laptop-code"></i><h3>Web Design</h3></div>
+<div class="card"><i class="fa fa-paint-brush"></i><h3>UI Design</h3></div>
+<div class="card"><i class="fa fa-mobile-screen"></i><h3>Responsive</h3></div>
+</div>
+</section>
 
-    <!-- Projects -->
-    <section id="projects" class="section">
-        <h2>Projects</h2>
-        <p>Interactive dashboards, APIs, animations, and responsive web apps.</p>
-    </section>
+<section id="gallery" class="section light">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://picsum.photos/300?1">
+<img src="https://picsum.photos/300?2">
+<img src="https://picsum.photos/300?3">
+<img src="https://picsum.photos/300?4">
+</div>
+</section>
 
-    <!-- Contact -->
-    <section id="contact" class="section">
-        <h2>Contact</h2>
-        <p>Email: alexdev@email.com</p>
-    </section>
+<section id="contact" class="section">
+<h2>Contact Us</h2>
+<form class="contact-form">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Message"></textarea>
+<button>Send Message</button>
+</form>
+</section>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
